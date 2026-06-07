@@ -1,0 +1,89 @@
+NTT Data Thailand (September 2024 - Present)
+ตำแหน่ง Senior Associate Software Applications Development Engineer
+
+1. โปรเจค financial integration system
+ได้เริ่มทำงานในโปรเจค redevelop and improve already exiting and build new function of financial integration system to fulfill better user experience and that user can manage and govern financial activities between admin and dealers.  By support user 400 users from 157 companies
+
+โปรเจคใช้รูปแบบการจัดการแบบ agile ที่ทำงานเป็น sprint และรับ feedback กับลูกค้าโดยตรงหลังจบ sprint ทุกครั้ง
+
+ในช่วงของการ requirement gathering ฉันได้ทำการเสนอให้มีการใช้ broard System Flow ที่เคยใช้จากบริษัท AXONS มาให้ทีมทดลองใช้ ผลคือ ทีมสื่อสารเข้าใจกันมากขึ้น มองเห็นภาพมากขึ้น นอกเหนือจากการอ่านเอกสารของทาง BA 
+
+ในตอนต้นโปรเจคฉันได้ทำงาน สร้าง CI/CD pipeline บน GitLab ตาม template ของทีม infra ออกแบบมาให้ โดยฉันได้ปรับค่า config ต่างๆ และนำโปรเจคขึ้น pipeline
+
+ในส่วนของ Frontend development ฉันใช้ NextJs/TypeScript โดยงานที่ฉันทำมีดังนี้
+- structure ของโปรเจคตั้งแต่การ design project structure, create share config file เช่น http config, service template, handle error and routing 
+- ใช้ NextAuth เชิ่อมกับระบบ SSO ของ Azure AD ในการทำ authentication 
+- ทำ access control โดยจะได้รับ permission จาก API internal ของลูกค้า มาควบคุมการเข้าถึงการใช้งานระดับ element ในระบบ
+- เขียนโปรแกรมการ input form จากการ config form template from master data และมีการคำนวณค่าแบบ real-time เมื่อ input เปลี่ยน โดยใช้ react hook form ในการ manage and validate data
+- เขียนโปรแกรมแสดง report ในรูปแบบของตาราง ที่มีรูปแบบตาม business ประมาณ 10 report
+- เขียนโปรแรมทำการออก report เป็น pdf file โดยใช้ lib html2canvas and jspdf และ print ใน layout A4
+- เขียน unit test coverage 80% 
+- เขียนโปรแกรมตาม standard ของ eslint and SonarDube
+
+นอกจากนี้ยังได้ทำการ poc การออก excel report ที่สามารถ custom style และ render dynamic row and column โดยใช้ ExcelJs สำหรับ excel report ที่ไม่ได้มีการตกแต่ง style และ dynamic data จะใช้ xlsx-template
+ซึ่งฉันได้ทดลองเขียนเพื่อได้ว่า lib นี้สามารถออกรายงานตามที่ลูกค้าต้องการได้หรือไม่ เช่น  การใส่ style, number format, sheet protection, print layout, merge cell, dynamic row and column ซึ่งฉันได้ทดลองเขียนและส่งให้ backend dev นำไปใช้งานต่อใน NodeJs
+
+ในส่วนของ security เมื่อได้ผลการ scan จาก Pentest team และ WebScan ฉันได้ หาแนวทางแก้ไข ร่วมกับทางทีม security ทำการแก้ไข code และนำข้อผิดพลาดไปปรับใช้ในโปรเจคอื่น เพื่อไม่ให้เกิดปัญหาซ้ำ
+
+2. โปรเจค claim system
+use by dealerships across Thailand (700 users) by dealer can create claim requests to TMT to Subport each sales activity, redevelop and enhance the existing Web Claim System, improve user experience
+
+ในตอนต้นโปรเจคฉันได้กำหนด standard ในการ develop เช่น Project Structure, naming, API Error Handling, standard API, OWASP Top 10, React Style Guide และ Source code management (git control standard) และนำเสนอและแชร์กับ dev ในทีม 3 คน และ sa 2 คน
+
+ตอนวิเคราะห์ requirement ฉันได้ทำการสร้าง broad และเขียน system flow 5 layers ที่ฉันเคยพูดถึง จนเข้าใจระบบทั้งหมดทุก layers และออกแบบ API เอง
+
+โดยในโปรเจคนี้ฉันทำทั้ง frontend and backend
+
+ในส่วนของ Frontend development ฉันใช้ React (single page) and TypeScript โดยงานที่ฉันทำมีดังนี้
+- ออกแบบ component ต่างๆ ว่า component ไหนบ้างที่คสรทำเป็น share component เพื่อลด code duplicate ซึ่งทำให้ผลการ scan บน sonarQube มี code duplicate ไม่เกิน 10 %
+- create input form มากกว่า 20 screen โดยทาง form จะเป็น from ที่มี config รูปแบบการแสดงผล และการ input ด้วย
+- มีะรบบการ approve หลาย step
+
+ในส่วนของ Backend development ฉันใช้ NestJs ใน module ของการสร้าง master data และเขียน api document by Swager
+
+ในการ debug and fix defect ฉันสามารถเข้าไปแก้ issue ได้ทั้งฝั่ง Frontend and Backend
+
+ในส่วนของ security เมื่อได้ผลการ scan จาก Pentest team และ WebScan ฉันได้ หาแนวทางแก้ไข ร่วมกับทางทีม security ทำการแก้ไข code
+
+
+AXONS (CP Group) (July 2021 - August 2024)
+Software Developer
+
+ฉันได้ทำโปรเจคประมาณ 5 โปรเจค ได้แก่
+1. Smart Drug เป็น App เกี่ยวกับการเก็บข้อมูลยาที่ใช้ในปศุสัตว์ โดยจะบอกรายละเอียดยา คำนวณโดสการใช้
+2. Smart Diagnosis เป็น feature ที่ทำต่อจาก smart drug โดยจะทำการวิเคราะห์โรคของสุกรจากข้อมูลที่เกษตรกรกรอกเข้ามาว่าอาการที่เจอ เป็นข้อมบ่งชี้โรคใดได้บ้าง ซึ่งจะมีรายละเอียดโรค วิธีการรักษาเบื้องต้น และข้อมูลการติดต่สัตวแพทย์ให้
+3. Smart BIO เป็น Web สำหรับการ booking เข้าเยี่ยมฟาร์มปศุสัตว์ ซึ่งแต่ละฟาร์มจะมีเงื่อนไขการกักตัว ก่อนเข้าฟาร์มต่างกันไป และจะมีการแจ้งเตือนไปหาผู้จัดการฟาร์ม ว่าใคร มีเงื่อนไขอะไร เข้ามาที่ฟาร์มบ้าง
+4. Farm Reserve เป็น Web สำหรับจองพันธุ์สัตว์ สำหรับการซื้อขายสุกร
+5. Smart More เป็น Web เพื่อการจัดการฟาร์มโคนม โดยจะมีการบันทึกข้อมูลการเลี้ยง เช่น  วันคลอด วันผสม น้ำเชื้อที่ใช้ และประวัติสุขภาพอื่นๆ บันทึกปริมาณน้ำนมทั้งรายตัว และรายฟาร์ม และบันทึกองค์ประกอบน้ำนม บันทึกรายรับรายจ่าย และสามารถดึงข้อมูลมาประมวลผลวิเคราะห์ได้อย่าง real time เพื่อปรับปรุงประสิทธิภาพฟาร์มได้อย่างตรงจุด แม่นยำ และแจ้งเตือนกิจกรรมฟาร์มในแต่ละวัน นี่เป็นเว็ปข้อมูลเบื้องต้นของเว็ป https://cpffeedsolution.com/smart-more/ https://www.youtube.com/watch?v=Kqdn5AWng_Y
+
+หน้าที่หลักของฉันจะเป็น Backend โดยใช้ C# .NET core ในการเขียนโปรแกรม
+นอกจากนั้นฉันยังได้ออกแบบ database Oracle และ REST API ที่ต้องใช้ในระบบทั้งหมด
+และเป็นคนเริ่มนำ System + Swimlance Flowchart มาใช้ในการทำงานกับทีม
+โดยเริ่มต้นจาก 3 เลน ได้แก่
+1. User interface 
+2. API
+3. Database
+
+และตอนทำโปรเจค Smart More ทีมใช้ Agile ในการทำงาน จนพัฒนามาเป็น flowchart 5 เลน ที่การออกแบบระบบ หรือ brainstorm ได้แก่ 
+1. Business logic 
+2. User interface 
+3. API
+4. Database
+5. External system
+โดยจะใส่ข้อมูลในแต่ละส่วนตั้งแต่ ความเป็นมาและ แล้วโยงให้เห็นความสัมพันธ์และ data flow ที่จะเกิดขึ้นเมื่อมี input หรือ actions ต่างๆ
+ซึ่งได้รับคำชอบจากทาง PO ว่าทำให้ทุกคนตั้งแต่ PO - DEV สามารถทำงานต่อได้ง่ายมาก
+
+- ใช้ NextAuth เชิ่อมกับระบบ SSO ของ Azure AD ในการทำ authentication, 
+- Config Azure pipeline ของโปรเจคตาม template ของทีม Infra, 
+- Train TDD และนำมาสอนคนในทีมต่อ
+- ทำ SAST ด้วย Checkmarx and SonarQube ซึ่งช่วยลดปัญหา defect ได้
+- Led and mentored a team of 5+ engineers, conducting code reviews, setting quality standards, and overseeing task estimation, planning, and prioritization to ensure on-time project delivery
+
+Internet Thailand Public Company Limited (INET) July 2020 - July 2021
+IoT Engineer
+
+Contributed to the development and maintenance of an enterprise IoT device management platform, supporting centralized monitoring and provisioning of network devices with complex hierarchical relationships.
+Accomplishments:
+- Developed and maintained a device management platform handling ~300 enterprise network devices with hierarchical parent-child relationships, enabling centralized tracking, provisioning, and status monitoring.
+- Built RESTful APIs with Node.js and Flask to streamline IoT data flow between devices and the management layer, improving system efficiency and platform scalability.
+- Optimized MySQL database schema to support hierarchical device relationships and high-read queries, contributing to improved platform performance and reliability.
